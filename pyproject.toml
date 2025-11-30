@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "cw2simp"
+version = "0.1.0"
+description = ""
+authors = ["Raphaël Tinarrage <raphael.tinarrage@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+#python = "^3.12"
+python = ">=3.12,<3.15"
+numpy = "^2.3.3"
+scipy = "^1.16.2"
+gudhi = "^3.11.0"
+matplotlib = "^3.10.7"
+networkx = "^3.5"
+line-profiler = "^5.0.0"
+cvxpy = "^1.7.3"
+ortools = "^9.14.6206"
+cmap = "^0.6.2"
+h5py = "^3.15.1"
+torch = "^2.9.1"
+notebook = "^7.5.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
