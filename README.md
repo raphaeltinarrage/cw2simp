@@ -7,8 +7,8 @@ Prototype implementation for the preprint
 
 ## Repository layout
 
-- `src/` core code
-- `scripts/` runnable scripts to triangulate spaces. Currently, includes real and complex projective spaces, Grassmannians, Stiefel manifolds, and orthogonal groups.
+- `src/` Core code
+- `scripts/` Runnable scripts to triangulate spaces. Currently, includes real and complex projective spaces, Grassmannians, Stiefel manifolds, and orthogonal groups.
 - `demos/` Jupyter notebooks
 - `tests/` Test suite
 - `data/`, `figures/` Example outputs and generated plots
